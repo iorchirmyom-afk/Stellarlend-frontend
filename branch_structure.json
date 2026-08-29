@@ -1,0 +1,21 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "main",
+    "origin",
+    "security/issue-1353-quality-high-improve-commitment-detail-action",
+    "security/issue-1363-quality-medium-improve-analytics-and-health"
+  ],
+  "parent": {
+    "main": null,
+    "origin": "main",
+    "security/issue-1353-quality-high-improve-commitment-detail-action": "main",
+    "security/issue-1363-quality-medium-improve-analytics-and-health": "main"
+  },
+  "order": [
+    "main",
+    "origin",
+    "security/issue-1353-quality-high-improve-commitment-detail-action",
+    "security/issue-1363-quality-medium-improve-analytics-and-health"
+  ]
+}
